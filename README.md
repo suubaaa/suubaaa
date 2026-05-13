@@ -1,4 +1,8 @@
-## Hi there 👋
+<h2>
+  hello, check out my personal site for more
+<br />
+  <a href="https://suba.moe">🔗 suba.moe</a>
+</h2>
 
 <!--
 **suubaaa/suubaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
